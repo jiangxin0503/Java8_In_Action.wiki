@@ -1,1 +1,40 @@
-# Java Lambda 表达式
+### 什么是Lambda 表达式
+可以把Lambda表达式理解为简洁地表示可传递的匿名函数的一种方式：它没有名称，但它有参数列表、函数主体、返回类型，可能还有一个可以抛出的异常列表。
+* 匿名:我们说匿名，是因为它不像普通的方法那样有一个明确的名称：写得少而想得多！
+* 函数:我们说它是函数，是因为Lambda函数不像方法那样属于某个特定的类。但和方法一样，Lambda有参数列表、函数主体、返回类型，还可能有可以抛出的异常列表。
+* 传递:Lambda表达式可以作为参数传递给方法或存储在变量中。
+* 简洁:无需像匿名类那样写很多模板代码。
+
+***
+_例:匿名函数和Lambda比较_
+
+_匿名函数_
+```
+Comparator<Apple> byWeight = new Comparator<Apple>() {
+    public int compare(Apple a1, Apple a2){
+        return a1.getWeight().compareTo(a2.getWeight());
+        }
+ };
+```
+
+_Lambda_
+```
+Comparator<Apple> byWeight =(Apple a1, Apple a2) -> a1.getWeight().compareTo(a2.getWeight());
+```
+
+
+### 基本语法
+
+
+```
+(parameters) -> expression
+```
+
+***或（请注意语句的花括号）***
+
+```
+(parameters) -> { statements; }
+```
+
+
+### 哪里以及如何使用Lambda
